@@ -1,0 +1,3 @@
+If you're considering **_[new garage construction](https://www.jackthegaragebuilder.com/services/new-home-garage/)_**, Jack the Carpenter, Inc. is the expert you can rely on. Specializing in custom garage designs and builds, they offer tailored solutions to meet your specific needs, whether it’s for extra storage, a home workshop, or a place to park your vehicle. With years of experience in new garage construction, their team provides exceptional craftsmanship, attention to detail, and ensures your garage is built to last. 
+
+![alt](https://www.jackthegaragebuilder.com/wp-content/uploads/2014/05/6.jpg)
