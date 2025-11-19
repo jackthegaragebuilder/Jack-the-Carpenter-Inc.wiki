@@ -1,0 +1,3 @@
+Jack the Carpenter, Inc. provides professional [garage repair in Saint Paul](https://www.jackthegaragebuilder.com/services/garage-repairing/). Whether your garage door is malfunctioning or your structure needs maintenance, our team offers fast, efficient solutions. We focus on restoring the functionality and safety of your garage, making sure it's fully operational in no time at all. 
+
+![alt](https://www.jackthegaragebuilder.com/wp-content/gallery/garages/78660008.JPG)
