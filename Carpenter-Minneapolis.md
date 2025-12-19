@@ -1,3 +1,2 @@
 Jack the Carpenter, Inc. is a trusted **_[Carpenter Minneapolis](https://www.jackthegaragebuilder.com/services/carpentry/)_** providing expert carpentry services for residential and commercial projects. Whether you need custom woodworking, repairs, or home improvements, our skilled team brings precision and craftsmanship to every job, ensuring your vision becomes a reality with superior attention to detail. 
 
-![Carpenter Minneapolis](https://www.jackthegaragebuilder.com/wp-content/uploads/2014/05/9.jpg)
