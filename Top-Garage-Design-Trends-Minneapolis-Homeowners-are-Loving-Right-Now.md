@@ -24,7 +24,7 @@ Green designs? That trend is also catching on. The heat-insulated walls, energy-
 
 **Customization for Lifestyle Needs**
 
-The needs of each home are different; customization is the name of the game in modern garage design. Personalized configurations are ever so popular, whether it's extra storage for outdoor gear or a dedicated hobby space. Builders have been working collaboratively with customers to build garages that completely cater for their lifestyle. _**[Contact U_s](https://www.jackthegaragebuilder.com/contact/)**_ today to de_sign a garage that perfectly fits your unique needs.
+The needs of each home are different; customization is the name of the game in modern garage design. Personalized configurations are ever so popular, whether it's extra storage for outdoor gear or a dedicated hobby space. Builders have been working collaboratively with customers to build garages that completely cater for their lifestyle. _**[Contact Us](https://www.jackthegaragebuilder.com/contact/)**_ today to de_sign a garage that perfectly fits your unique needs.
 
 **Call to Action**
 
