@@ -16,7 +16,7 @@ It is equally important as the functionality. Modern flooring solutions such as 
 
 **Smart Technology Integration**
 
-One big player in garage upgrades is technology. Modern features include smart garage door openers, security cameras, motion-sensor lighting and temperature control systems. These upgrades are able to provide not only convenience, but also safety and energy productivity. Installing smart tech in a garage construction project in Minneapolis is something that has become quite critical these days in homes. _**[Call Now](tel:651-644-8896)**_ to upgrade your garage with the latest smart technology features.
+One big player in garage upgrades is technology. Modern features include smart garage door openers, security cameras, motion-sensor lighting and temperature control systems. These upgrades are able to provide not only convenience, but also safety and energy productivity. Installing smart tech in a garage construction project in Minneapolis is something that has become quite critical these days in homes. Call Now to upgrade your garage with the latest smart technology features.
 
 **Energy Efficiency and Sustainability**
 
